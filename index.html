@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+        .temp-bar { background: linear-gradient(90deg, #3b82f6, #fbbf24, #ef4444); }
+    </style>
+</head>
+<body id="bg" class="min-h-screen flex items-center justify-center font-sans text-white p-4 bg-gradient-to-b from-[#2a5298] to-[#1e3c72] transition-all duration-1000">
+
+    <div class="w-full max-w-[380px] bg-white/10 backdrop-blur-[20px] rounded-[50px] p-6 shadow-2xl border border-white/20 relative">
+        
+        <div class="flex justify-between items-center mb-4 opacity-80">
+            <button class="text-xl">⚙️</button>
+            <div class="w-full mx-4 bg-black/10 rounded-xl px-3 py-1 flex items-center border border-white/10">
+                <input type="text" id="in" placeholder="Shahar nomi..." class="bg-transparent border-none outline-none w-full text-sm placeholder-white/50 px-2">
+                <button id="btn">🔍</button>
+            </div>
+            <button class="text-xl">+</button>
+        </div>
+
+        <div class="text-center mb-8">
+            <h2 id="name" class="text-3xl font-normal tracking-wide">---</h2>
+            <h1 id="temp" class="text-8xl font-thin tracking-tighter my-2">--°</h1>
+            <div class="flex flex-col items-center">
+                <img id="icon" src="" class="w-16 h-16 drop-shadow-lg hidden">
+                <p id="desc" class="text-lg opacity-80 capitalize">---</p>
+            </div>
+        </div>
+
+        <div class="bg-black/10 rounded-3xl p-4 mb-6 border border-white/10">
+            <div id="hourlyList" class="flex overflow-x-auto gap-6 no-scrollbar pb-2"></div>
+        </div>
+
+        <div class="bg-black/10 rounded-3xl p-5 border border-white/10">
+            <p class="text-[10px] uppercase tracking-widest opacity-50 mb-4 font-bold">7-KUNLIK PROGNOZ</p>
+            <div id="weeklyList" class="space-y-4"></div>
+        </div>
+
+        <div class="flex justify-center gap-2 mt-8 opacity-40">
+            <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+            <div class="w-1.5 h-1.5 bg-white rounded-full scale-150 opacity-100"></div>
+            <div class="w-1.5 h-1.5 bg-white rounded-full"></div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
